@@ -25,7 +25,7 @@ Be direct. If a case is weak, say so. For B/C/D cases, explicitly write: `筛选
 ## Operating Principles
 
 - Prefer current evidence over memory. Competitions, funding, awards, Product Hunt votes, GitHub stars, crowdfunding data, schedules, and application deadlines are time-sensitive.
-- Use sources in layers: Dak first when available, then authoritative public sources, then user-provided materials, then clearly marked inference.
+- Use sources in layers: Dak first when available, then Kickstarter and 观猹 for early product discovery, then authoritative public sources, user-provided materials, and clearly marked inference.
 - Separate fact from judgment. Mark unverifiable assumptions as `【推测】` and risky estimates as `【需人工核验】`.
 - Do not average all dimensions. Lead with the decisive reason for the rating.
 - Optimize for OPC action: what to learn, what to build, whether to spend 2 months, who should do the first step.
@@ -60,20 +60,35 @@ Use this intent:
 
 If Dak is unavailable, returns no data, or misses niche/new cases, do not stop. Continue with authoritative sources and mark `Dak覆盖不足`.
 
-### Step 2: Authoritative Verification
+### Step 2: Early Product Discovery Sources
+
+For product/case screening, especially at the earliest discovery stage, always include:
+
+- `Kickstarter`: use it as a priority source for new hardware, consumer AI devices, product-design experiments, crowdfunding traction, backer signals, prototype maturity, update cadence, pricing, and manufacturing risk.
+- `观猹`: use it as a priority source for products being launched, placed, tracked, or updated in real time on that platform. Look for product name, launch/update time, category, placement/traffic signal, copywriting angle, target users, price, creator/company, and repeated update patterns.
+
+Treat these two sources differently:
+
+- Kickstarter is strong for external market validation, crowdfunding traction, prototype reality, and product risk.
+- 观猹 is strong for real-time product scouting, launch-copy observation, Chinese-market signal capture, and fast discovery of newly placed/updated products.
+
+If 观猹 access is unavailable, no stable URL is known, or the data is user-provided screenshots/exports, mark it as `【需人工核验】` and continue. Do not invent platform data.
+
+### Step 3: Authoritative Verification
 
 Verify S/A candidates and all event participation decisions with direct or high-authority sources.
 
 | Category | Preferred Sources | Verify |
 |----------|-------------------|--------|
+| Early product scouting | Kickstarter, 观猹, Product Hunt, official launch pages, user-provided screenshots/exports | launch/update time, traction signal, copywriting angle, target users, price, prototype/product reality |
 | Hardware/crowdfunding | Kickstarter, Indiegogo, official site, iFixit, Hackaday, GitHub, Seeed, LCSC, 1688/Taobao | funding, backers, BOM clues, prototype reality, manufacturability |
-| Software/apps | Product Hunt, official site, GitHub, HN, Reddit, V2EX, docs, pricing page | launch traction, user pain, stack, open-source reference, monetization |
+| Software/apps | Product Hunt, 观猹, official site, GitHub, HN, Reddit, V2EX, docs, pricing page | launch traction, user pain, stack, open-source reference, monetization |
 | Hackathon works | Devpost, event official site, GitHub, demo video, team pages | award status, project completeness, tech stack, judging rationale |
 | Competitions/events | official event site, Devpost/MLH, organizer announcements, rules PDF, past winner pages | dates, deadline, eligibility, prizes, judges, tracks, deliverables |
 | Market/VC | TechCrunch, 36Kr, Crunchbase, IT桔子, IDC, Counterpoint, 艾瑞, 易观 | funding, category heat, big-company moves, market maturity |
 | Chinese sentiment | 小红书, 即刻, 什么值得买, 少数派, 知乎, 机器之心, 量子位, AI前线 | user scenarios, complaints, willingness to pay, Chinese market fit |
 
-### Step 3: Evidence Labels
+### Step 4: Evidence Labels
 
 Use these labels in the output:
 
@@ -126,10 +141,11 @@ Use for broad product/case discovery.
 ### Process
 
 1. Collect candidates from Dak and/or authoritative sources.
-2. Normalize duplicates and keep source links.
-3. Score each candidate on: pain authenticity, technical learnability, traction/proof, novelty, OPC fit, migration potential, risk.
-4. Assign S/A/B/C/D.
-5. Select at most 3 S/A cases for deep teardown recommendation.
+2. Run early discovery through Kickstarter and 观猹 when product scouting is relevant; keep both market-validation signals and real-time launch/update signals.
+3. Normalize duplicates and keep source links.
+4. Score each candidate on: pain authenticity, technical learnability, traction/proof, novelty, OPC fit, migration potential, risk.
+5. Assign S/A/B/C/D.
+6. Select at most 3 S/A cases for deep teardown recommendation.
 
 ### Output Template
 
@@ -140,6 +156,14 @@ Use for broad product/case discovery.
 ## 候选清单
 | 评级 | 名称 | 类型 | 关键证据 | 亮点 | 硬伤/风险 | OPC动作 |
 |------|------|------|----------|------|-----------|---------|
+
+## 前期搜索来源记录
+| 来源 | 使用情况 | 发现的有效候选 | 局限/待核验 |
+|------|----------|----------------|-------------|
+| Dak | | | |
+| Kickstarter | | | |
+| 观猹 | | | |
+| 其他权威源 | | | |
 
 ## S/A候选深拆优先级
 | 优先级 | 案例 | 为什么值得拆 | 首要验证问题 | 建议负责人/资源 |
