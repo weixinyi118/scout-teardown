@@ -65,14 +65,14 @@ If Dak is unavailable, returns no data, or misses niche/new cases, do not stop. 
 For product/case screening, especially at the earliest discovery stage, always include:
 
 - `Kickstarter`: use it as a priority source for new hardware, consumer AI devices, product-design experiments, crowdfunding traction, backer signals, prototype maturity, update cadence, pricing, and manufacturing risk.
-- `观猹`: use it as a priority source for products being launched, placed, tracked, or updated in real time on that platform. Look for product name, launch/update time, category, placement/traffic signal, copywriting angle, target users, price, creator/company, and repeated update patterns.
+- `观猹` WeChat Mini Program (`#小程序://观猹/miIyTp5elsT81fo`): use it as a priority first-hand source for products being launched, placed, tracked, or updated in real time on that platform. Look for product name, launch/update time, category, placement/traffic signal, copywriting angle, target users, price, creator/company, and repeated update patterns.
 
 Treat these two sources differently:
 
 - Kickstarter is strong for external market validation, crowdfunding traction, prototype reality, and product risk.
 - 观猹 is strong for real-time product scouting, launch-copy observation, Chinese-market signal capture, and fast discovery of newly placed/updated products.
 
-If 观猹 access is unavailable, no stable URL is known, or the data is user-provided screenshots/exports, mark it as `【需人工核验】` and continue. Do not invent platform data.
+Codex usually cannot directly crawl WeChat Mini Program deep links from a normal browser or search engine. If direct access is unavailable, ask the user for screenshots, exports, copied product text, or a shareable web URL. Treat user-provided 观猹 screenshots/exports as first-hand platform material, but mark extracted details as `【需人工核验】` unless the source image/export is visible in the task context. Do not invent platform data.
 
 ### Step 3: Authoritative Verification
 
